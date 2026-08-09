@@ -1,5 +1,7 @@
+# Hi there, I'm Aryan! 👋
+
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=4E2A1E&center=true&vcenter=true&width=600&lines=Hi+%F0%9F%90%8B%2C+I'm+Aryan!;Mobile+%26+Full-Stack+Developer;Building+MandirKhata+%F0%9F%9B%95;Flutter+%E2%80%A2+Firebase+%E2%80%A2+Dart" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=4E2A1E&center=true&vcenter=true&width=600&lines=Mobile+%26+Full-Stack+Developer;Building+MandirKhata+%F0%9F%9B%95;Flutter+%E2%80%A2+Firebase+%E2%80%A2+Dart" alt="Typing SVG" />
   
   <p align="center">
     <b>Passionate Mobile & Software Engineer crafting high-performance, aesthetically stunning applications with Flutter, Dart & Firebase.</b>
